@@ -2,3 +2,4 @@
 runtime config/options.vim
 runtime config/colorscheme.vim
 runtime config/keymaps.vim
+runtime config/autocmds.vim
