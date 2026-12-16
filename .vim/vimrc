@@ -1,0 +1,2 @@
+" Load config in order
+runtime config/options.vim
