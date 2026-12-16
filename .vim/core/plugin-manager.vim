@@ -34,3 +34,4 @@ command! PluginUpdate call s:UpdatePlugins()
 " Plugins
 call s:AddPlugin('junegunn/fzf')
 call s:AddPlugin('junegunn/fzf.vim')
+call s:AddPlugin('yegappan/lsp')
