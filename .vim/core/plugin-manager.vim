@@ -18,3 +18,15 @@ function! s:AddPlugin(github_repository) abort
 
   execute 'set runtimepath+=' . fnameescape(plugin_path)
 endfunction
+
+" Pull the latest changes for every installed plugin
+function! s:UpdatePlugins() abort
+  for plugin_path in glob(s:plugin_directory . '/*', 0, 1)
+    let plugin_name = fnamemodify(plugin_path, ':t')
+    let pull_output = system('git -C ' . shellescape(plugin_path) . ' pull --ff-only 2>&1')
+    echomsg plugin_name . ': ' . split(trim(pull_output), "\n")[0]
+    silent! execute 'helptags ' . fnameescape(plugin_path . '/doc')
+  endfor
+endfunction
+
+command! PluginUpdate call s:UpdatePlugins()
