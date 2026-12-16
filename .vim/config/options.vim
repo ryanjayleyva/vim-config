@@ -53,3 +53,9 @@ set shortmess+=WI
 
 " Treat .h files as C
 let g:c_syntax_for_h = 1
+
+" Refresh git signs
+set updatetime=300
+
+" Define git keymaps
+let g:gitgutter_map_keys = 0
