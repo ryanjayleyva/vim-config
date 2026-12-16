@@ -37,6 +37,19 @@ autocmd User LspSetup call LspAddServer([
 \     },
 \   },
 \   #{
+\     name: 'yamlls',
+\     filetype: ['yaml'],
+\     path: 'yaml-language-server',
+\     args: ['--stdio'],
+\     rootSearch: ['.git/'],
+\     workspaceConfig: #{
+\       yaml: #{
+\         schemaStore: #{enable: v:true},
+\         format: #{enable: v:true},
+\       },
+\     },
+\   },
+\   #{
 \     name: 'jsonls',
 \     filetype: ['json', 'jsonc'],
 \     path: 'vscode-json-language-server',
