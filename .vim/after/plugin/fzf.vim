@@ -1,6 +1,9 @@
 " List hidden files, skip .git and installed plugins
 let $FZF_DEFAULT_COMMAND = "rg --files --hidden --glob '!.git/' --glob '!plugged/'"
 
+" Tall, narrow popup
+let g:fzf_layout = { 'window': { 'width': 0.6, 'height': 0.9 } }
+
 " Preview above the results instead of beside them (toggle with ctrl-/)
 let g:fzf_preview_window = ['up:50%', 'ctrl-/']
 
