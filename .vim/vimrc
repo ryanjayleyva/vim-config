@@ -1,2 +1,3 @@
 " Load config in order
 runtime config/options.vim
+runtime config/colorscheme.vim
