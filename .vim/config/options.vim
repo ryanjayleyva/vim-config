@@ -19,6 +19,7 @@ set nowrap
 set signcolumn=yes
 set scrolloff=8
 set laststatus=0
+set cursorline
 
 " Indentation
 set tabstop=2
