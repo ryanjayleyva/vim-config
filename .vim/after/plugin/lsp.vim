@@ -67,6 +67,13 @@ autocmd User LspSetup call LspAddServer([
 \     path: 'vscode-json-language-server',
 \     args: ['--stdio'],
 \   },
+\   #{
+\     name: 'marksman',
+\     filetype: ['markdown'],
+\     path: 'marksman',
+\     args: ['server'],
+\     rootSearch: ['.marksman.toml', '.git/'],
+\   },
 \ ])
 
 " Map keys only in buffers with a language server attached
