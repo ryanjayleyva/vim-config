@@ -11,6 +11,12 @@ autocmd User LspSetup call LspAddServer([
 \     rootSearch: ['tsconfig.json', 'jsconfig.json', 'package.json', '.git/'],
 \     workspaceConfig: #{vtsls: #{autoUseWorkspaceTsdk: v:true}},
 \   },
+\   #{
+\     name: 'jsonls',
+\     filetype: ['json', 'jsonc'],
+\     path: 'vscode-json-language-server',
+\     args: ['--stdio'],
+\   },
 \ ])
 
 " Map keys only in buffers with a language server attached
