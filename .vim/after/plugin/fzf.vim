@@ -4,8 +4,8 @@ let $FZF_DEFAULT_COMMAND = "rg --files --hidden --glob '!.git/' --glob '!plugged
 " Tall, narrow popup
 let g:fzf_layout = { 'window': { 'width': 0.6, 'height': 0.9 } }
 
-" Preview above the results instead of beside them (toggle with ctrl-/)
-let g:fzf_preview_window = ['up:50%', 'ctrl-/']
+" Preview above the results instead of beside them (toggle with ctrl-o)
+let g:fzf_preview_window = ['up:50%', 'ctrl-o']
 
 " Re-run ripgrep on every keystroke so fzf shows real matches, not fuzzy ones
 function! s:LiveGrep(initial_query, fullscreen) abort
