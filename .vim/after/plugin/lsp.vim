@@ -1,6 +1,18 @@
 " Show diagnostics as virtual text
 autocmd User LspSetup call LspOptionsSet(#{showDiagWithVirtualText: v:true})
 
+" Register language servers
+autocmd User LspSetup call LspAddServer([
+\   #{
+\     name: 'vtsls',
+\     filetype: ['javascript', 'javascriptreact', 'typescript', 'typescriptreact'],
+\     path: 'vtsls',
+\     args: ['--stdio'],
+\     rootSearch: ['tsconfig.json', 'jsconfig.json', 'package.json', '.git/'],
+\     workspaceConfig: #{vtsls: #{autoUseWorkspaceTsdk: v:true}},
+\   },
+\ ])
+
 " Map keys only in buffers with a language server attached
 function! s:MapLspKeys() abort
   nnoremap <buffer> K <Cmd>LspHover<CR>
