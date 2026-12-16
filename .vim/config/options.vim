@@ -22,8 +22,8 @@ set laststatus=0
 set cursorline
 
 " Indentation
-set tabstop=2
-set shiftwidth=2
+set tabstop=4
+set shiftwidth=4
 set expandtab
 set smartindent
 set formatoptions+=r
