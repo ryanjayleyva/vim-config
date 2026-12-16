@@ -2,16 +2,12 @@
 
 Personal Vim configuration for integration and automation work. It uses the
 Vim that ships with macOS, so it works on machines where Neovim isn't an
-option. Managed with [GNU Stow](https://www.gnu.org/software/stow/).
+option.
 
 ## Credits
 
 This setup leans on these open source projects. Thank you to the people who
 build and maintain them.
-
-### Dotfiles
-
-- [GNU Stow](https://www.gnu.org/software/stow/)
 
 ### Editor
 
