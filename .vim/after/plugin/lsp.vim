@@ -4,6 +4,17 @@ autocmd User LspSetup call LspOptionsSet(#{showDiagWithVirtualText: v:true})
 " Search for these files to find the root and to start eslint only in projects that use it
 let s:eslint_config_files = ['eslint.config.js', 'eslint.config.cjs', 'eslint.config.mjs', 'eslint.config.ts', 'eslint.config.mts', 'eslint.config.cts']
 
+" Accept CloudFormation tags because the parser flags unknown tags
+let s:cloudformation_tags = [
+\   '!Ref scalar',
+\   '!Sub scalar',
+\   '!GetAtt scalar',
+\   '!ImportValue scalar',
+\   '!Join sequence',
+\   '!Select sequence',
+\   '!If sequence',
+\ ]
+
 " Register language servers
 autocmd User LspSetup call LspAddServer([
 \   #{
@@ -46,6 +57,7 @@ autocmd User LspSetup call LspAddServer([
 \       yaml: #{
 \         schemaStore: #{enable: v:true},
 \         format: #{enable: v:true},
+\         customTags: s:cloudformation_tags,
 \       },
 \     },
 \   },
