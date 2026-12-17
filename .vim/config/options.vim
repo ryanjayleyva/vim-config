@@ -55,6 +55,10 @@ set shortmess+=WI
 " Treat .h files as C
 let g:c_syntax_for_h = 1
 
+" Use the NFA regex engine because the auto engine
+" makes macOS Vim's typescript syntax exceed redrawtime
+set regexpengine=2
+
 " Refresh git signs
 set updatetime=300
 
