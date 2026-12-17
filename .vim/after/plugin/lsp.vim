@@ -1,5 +1,10 @@
 " Show diagnostics as virtual text
-autocmd User LspSetup call LspOptionsSet(#{showDiagWithVirtualText: v:true})
+" Sync incrementally because vtsls crashes on a full-text didChange
+" for files opened after startup (needs diff(), so not Apple's Vim)
+autocmd User LspSetup call LspOptionsSet(#{
+\   showDiagWithVirtualText: v:true,
+\   incrementalSync: v:true,
+\ })
 
 " Search for these files to find the root and to start eslint only in projects that use it
 let s:eslint_config_files = ['eslint.config.js', 'eslint.config.cjs', 'eslint.config.mjs', 'eslint.config.ts', 'eslint.config.mts', 'eslint.config.cts']
